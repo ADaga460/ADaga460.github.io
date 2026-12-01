@@ -50,6 +50,15 @@ export type Job = {
 
 export const work: Job[] = [
   {
+    org: 'Information Processing and Algorithms Laboratory (iPAL), Penn State',
+    role: 'Undergraduate researcher',
+    dates: 'Oct 2026–now',
+    place: 'University Park, PA',
+    summary: 'Undergraduate research under Dr. Vishal Monga.',
+    details: [],
+    stack: '',
+  },
+  {
     org: 'Lockheed Martin',
     role: 'Platform engineering intern',
     dates: 'May–Aug 2026',
@@ -398,6 +407,7 @@ export const places: Place[] = [
   { name: 'Mount Eddy', range: 'Klamath Mountains', short: 'Eddy', kind: 'hike', region: 'California', lat: 41.3199, lon: -122.4789, feet: 9025 },
   { name: 'Half Dome', range: 'Sierra Nevada', kind: 'hike', region: 'California', lat: 37.7459, lon: -119.5332, feet: 8839, note: 'Yosemite' },
   { name: 'Mount Diablo', range: 'Diablo Range', short: 'Diablo', kind: 'hike', region: 'California', lat: 37.8816, lon: -121.9142, feet: 3849 },
+  { name: 'Mission Peak', range: 'Diablo Range', kind: 'hike', region: 'California', lat: 37.5125, lon: -121.8806, feet: 2517, note: 'Fremont' },
   { name: 'Black Mountain', range: 'Santa Cruz Mountains', short: 'Black Mtn.', kind: 'hike', region: 'California', lat: 37.3194, lon: -122.1453, feet: 2812 },
   { name: 'Rancho San Antonio Preserve', kind: 'hike', region: 'California', lat: 37.33, lon: -122.09 },
   { name: 'Castle Rock', kind: 'hike', region: 'California', lat: 37.23, lon: -122.1 },

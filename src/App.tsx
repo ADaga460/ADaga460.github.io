@@ -145,15 +145,17 @@ export default function App() {
                     {j.role} · {j.place}
                   </p>
                   <p>{j.summary}</p>
-                  <details>
-                    <summary>More</summary>
-                    <ul>
-                      {j.details.map((d, i) => (
-                        <li key={i}>{d}</li>
-                      ))}
-                    </ul>
-                  </details>
-                  <div className="entry__meta mono">{j.stack}</div>
+                  {j.details.length > 0 && (
+                    <details>
+                      <summary>More</summary>
+                      <ul>
+                        {j.details.map((d, i) => (
+                          <li key={i}>{d}</li>
+                        ))}
+                      </ul>
+                    </details>
+                  )}
+                  {j.stack && <div className="entry__meta mono">{j.stack}</div>}
                 </div>
               </li>
             ))}
