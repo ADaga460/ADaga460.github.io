@@ -408,6 +408,7 @@ export const places: Place[] = [
   { name: 'Half Dome', range: 'Sierra Nevada', kind: 'hike', region: 'California', lat: 37.7459, lon: -119.5332, feet: 8839, note: 'Yosemite' },
   { name: 'Mount Diablo', range: 'Diablo Range', short: 'Diablo', kind: 'hike', region: 'California', lat: 37.8816, lon: -121.9142, feet: 3849 },
   { name: 'Mission Peak', range: 'Diablo Range', kind: 'hike', region: 'California', lat: 37.5125, lon: -121.8806, feet: 2517, note: 'Fremont' },
+  { name: 'Rose Peak', range: 'Diablo Range', kind: 'hike', region: 'California', lat: 37.5111, lon: -121.7248, feet: 3817, note: 'Ohlone Wilderness' },
   { name: 'Black Mountain', range: 'Santa Cruz Mountains', short: 'Black Mtn.', kind: 'hike', region: 'California', lat: 37.3194, lon: -122.1453, feet: 2812 },
   { name: 'Rancho San Antonio Preserve', kind: 'hike', region: 'California', lat: 37.33, lon: -122.09 },
   { name: 'Castle Rock', kind: 'hike', region: 'California', lat: 37.23, lon: -122.1 },
@@ -426,6 +427,10 @@ export const places: Place[] = [
   { name: 'Kodachrome Basin State Park', kind: 'park', region: 'Southwest', lat: 37.5, lon: -111.99 },
   { name: 'Great Salt Lake', kind: 'other', region: 'Southwest', lat: 41.1, lon: -112.5 },
   { name: 'Colorado Rockies', kind: 'other', region: 'Southwest', lat: 39.6, lon: -106.0, note: 'drove through' },
+
+  // Northwest and Alaska. Named apart from the parks, since names are used as keys.
+  { name: 'Mount Rainier (mountain)', range: 'Cascades', short: 'Rainier', kind: 'hike', region: 'Northwest & Rockies', lat: 46.8523, lon: -121.7603, feet: 14410 },
+  { name: 'Denali (mountain)', range: 'Alaska Range', short: 'Denali', kind: 'hike', region: 'Alaska', lat: 63.0692, lon: -151.007, feet: 20310 },
 
   // Hawaii
   { name: 'Diamond Head', range: 'Oʻahu', kind: 'hike', region: 'Hawaii', lat: 21.2619, lon: -157.8061, feet: 761 },

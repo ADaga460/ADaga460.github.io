@@ -8,7 +8,7 @@ const LEFT = 64; // room for the elevation axis
 const RIGHT = 16;
 const TOP = 34;
 const BASE = 250; // baseline; names hang below it
-const CEIL = 15000;
+const CEIL = 21000;
 const y = (ft: number) => BASE - (ft / CEIL) * (BASE - TOP);
 
 // A little variety so the peaks don't look stamped out: each gets its own
@@ -30,11 +30,11 @@ function Skyline() {
   return (
     <div className="skyline">
       <p className="skyline__summary">
-        {peaks.length} summits, {peaks.filter((p) => p.feet! >= 14000).length} of them over 14,000 ft. Hover or tap
+        {peaks.length} mountains, drawn by summit height. {peaks.filter((p) => p.feet! >= 14000).length} top 14,000 ft. Hover or tap
         one for details.
       </p>
       <div className="skyline__scroll">
-        <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Summits by elevation">
+        <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Mountains by summit elevation">
           <defs>
             {/* Color by actual elevation: foothills, rock, then snow. */}
             <linearGradient id="elev" gradientUnits="userSpaceOnUse" x1="0" y1={y(0)} x2="0" y2={y(CEIL)}>
@@ -47,7 +47,7 @@ function Skyline() {
             </linearGradient>
           </defs>
 
-          {[2000, 4000, 6000, 8000, 10000, 12000, 14000].map((ft) => (
+          {[2000, 4000, 6000, 8000, 10000, 12000, 14000, 16000, 18000, 20000].map((ft) => (
             <g key={ft} className={ft % 4000 === 0 ? 'grid grid--index' : 'grid'}>
               <line x1={LEFT} x2={W - RIGHT} y1={y(ft)} y2={y(ft)} />
               <text x={LEFT - 8} y={y(ft) + 4} textAnchor="end">
@@ -122,7 +122,7 @@ export default function Outside() {
         region to zoom in.
       </p>
       <Atlas />
-      <h3 className="minor">Summits</h3>
+      <h3 className="minor">Mountains I've hiked</h3>
       <Skyline />
     </>
   );
